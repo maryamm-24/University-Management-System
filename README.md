@@ -30,5 +30,5 @@ This system simulates a university's core enrollment functionalities using funda
 - Added stack-based **Undo/Redo** functionality for enrollment actions.
 - Solved design challenges involving pointer consistency and modular logic.
 
-## 📂 Folder Structure
+
 
